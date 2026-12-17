@@ -1,2 +1,1 @@
-# projeto-santander-ataque-bruteforce
-Projeto do curso "Santander - Cibersegurança do Zero a prática".
+Desenvolvi um laboratório prático de segurança ofensiva durante a formação Santander – Cibersegurança do Zero à Prática, focado na execução de ataques de força bruta (Brute Force) em um ambiente controlado. Na prática, trabalhei na identificação e localização de máquinas na rede, na enumeração de informações com enum4linux e na testagem de credenciais com o Medusa, aprofundando não apenas a execução dos comandos, mas o propósito e o funcionamento de cada etapa no ciclo de avaliação de segurança.
